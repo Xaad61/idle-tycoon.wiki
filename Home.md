@@ -38,10 +38,8 @@ We welcome contributions from the community! Whether you're a developer, designe
 - **Write Documentation**: Assist in creating comprehensive guides and FAQs.
 - **Join Discussions**: Participate in conversations on feature requests, tool enhancements, and more.
 
-#### Getting Started
-To get started, check out our [Getting Started Guide](#) which includes instructions on how to set up your development environment, coding standards, and our contribution guidelines.
 
 #### Contact Us
-If you have any questions or need assistance, feel free to reach out through our [contact page](#) or join our [community forum](#).
+If you have any questions or need assistance, feel free to [reach out to us](https://apkidleofficetycoon.com/contact-us/).
 
 We’re excited to see how these tools will enhance your Idleoffice Tycoon experience and look forward to your contributions!
